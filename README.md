@@ -12,19 +12,28 @@
 
 
 <!--Intro start-->
-- 🔭 I’m currently working on **HTML, CSS,Tailwind, JavaScript, React**
+- 🔭 I build with **HTML, CSS, Tailwind CSS, JavaScript and React**
 
-- 🌱 I’m currently learning **Mechanical Engineering at Menoufia University**
+- 🌱 I study **Mechanical Engineering at Menoufia University**
 
-- ☁️ I've keen interest in Software Engineering. So,I'm learning **Frontend Development**
+- ☁️ I'm a **frontend developer** with a keen interest in software engineering
 
-- 💬 Ask me about **HTML, CSS,Tailwind, JS, react**
+- 💬 Ask me about **HTML, CSS, Tailwind CSS, JavaScript and React**
 
-- 📫 Feel free to reach me out **marwan.mf.tech@gmail.com**
+- 📫 Reach me at **marwan.mf.tech@gmail.com**
 <!--Intro end-->
 
 
-</p>
+<!--Projects start-->
+## Selected projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **Portfolio** | Personal site in English and Arabic, built with React, Vite and Tailwind CSS | [Live](https://marwan-mostafa.github.io/MyPortfolio/) · [Code](https://github.com/Marwan-Mostafa/MyPortfolio) |
+| **Furniro** | Furniture store front end in vanilla JavaScript, with cart, wishlist and comparison | [Live](https://marwan-mostafa.github.io/) · [Code](https://github.com/Marwan-Mostafa/marwan-mostafa.github.io) |
+| **Minimal Shopping** | Small storefront built from JavaScript components, with no framework | [Live](https://marwan-mostafa.github.io/minimal_shopping/) · [Code](https://github.com/Marwan-Mostafa/minimal_shopping) |
+| **Weather app** | Current weather for any city | [Live](https://marwan-mostafa.github.io/weather-app/) · [Code](https://github.com/Marwan-Mostafa/weather-app) |
+<!--Projects end-->
 
 
 <!-- Connect with me -->
