@@ -30,9 +30,10 @@
 | Project | What it is | Links |
 |---|---|---|
 | **Portfolio** | Personal site in English and Arabic, built with React, Vite and Tailwind CSS | [Live](https://marwan-mostafa.github.io/MyPortfolio/) · [Code](https://github.com/Marwan-Mostafa/MyPortfolio) |
-| **Furniro** | Furniture store front end in vanilla JavaScript, with cart, wishlist and comparison | [Live](https://marwan-mostafa.github.io/) · [Code](https://github.com/Marwan-Mostafa/marwan-mostafa.github.io) |
+| **Furniro** | Furniture store in vanilla JavaScript, in English and Arabic, with search, filters, cart, checkout and a dark theme | [Live](https://marwan-mostafa.github.io/) · [Code](https://github.com/Marwan-Mostafa/marwan-mostafa.github.io) |
+| **Positivus** | Marketing agency landing page built from a Figma design, with a testimonials slider | [Live](https://marwan-mostafa.github.io/positivus-Landing-page/) · [Code](https://github.com/Marwan-Mostafa/positivus-Landing-page) |
+| **Brainwave** | Design and web agency landing page, with a project form that knows the chosen service | [Live](https://marwan-mostafa.github.io/Brainwave-website/) · [Code](https://github.com/Marwan-Mostafa/Brainwave-website) |
 | **Minimal Shopping** | Small storefront built from JavaScript components, with no framework | [Live](https://marwan-mostafa.github.io/minimal_shopping/) · [Code](https://github.com/Marwan-Mostafa/minimal_shopping) |
-| **Weather app** | Current weather for any city | [Live](https://marwan-mostafa.github.io/weather-app/) · [Code](https://github.com/Marwan-Mostafa/weather-app) |
 <!--Projects end-->
 
 
